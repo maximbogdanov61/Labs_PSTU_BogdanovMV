@@ -1,0 +1,265 @@
+<mxfile host="Electron" pages="3">
+  <diagram id="A-0" name="A-0 Контекстная диаграмма">
+    <mxGraphModel dx="1558" dy="984" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=24;align=center;verticalAlign=middle" value="Блок-схема IDEF0&lt;div&gt;Семейный ужин: пюре с котлетами&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="700" x="250" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=18;align=center;verticalAlign=middle" value="A-0&lt;br&gt;Организовать семейный ужин, приготовив пюре с котлетами" vertex="1">
+          <mxGeometry height="170" width="350" x="420" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="input" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Картофель, фарш, молоко, масло, лук, специи" vertex="1">
+          <mxGeometry height="75" width="220" x="30" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="control" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Рецепт&#xa;Бюджет&#xa;Время приготовления&#xa;Пожелания семьи" vertex="1">
+          <mxGeometry height="130" width="250" x="470" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="mechanism" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Плита, кастрюли, сковорода&lt;br&gt;Кухонные принадлежности" vertex="1">
+          <mxGeometry height="110" width="290" x="450" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="output" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Готовый семейный ужин:&#xa;картофельное пюре и котлеты&#xa;Накрытый стол" vertex="1">
+          <mxGeometry height="90" width="250" x="900" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1" target="a0" value="Продукты">
+          <mxGeometry relative="1" x="0.0059" y="15" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="260" y="415" />
+              <mxPoint x="260" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="control" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1" target="a0" value="Правила и требования">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="mechanism" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1" target="a0" value="Оборудование">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="a0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1" target="output" value="Результат">
+          <mxGeometry relative="1" x="0.0769" y="15" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="790" y="415" />
+              <mxPoint x="790" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="A0" name="A0 Декомпозиция семейного ужина">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1600" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title2" parent="1" style="text;html=1;fontSize=23;align=center;verticalAlign=middle" value="Декомпозиция блока A0: организация семейного ужина" vertex="1">
+          <mxGeometry height="50" width="1000" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A1&#xa;Спланировать&#xa;семейный ужин" vertex="1">
+          <mxGeometry height="120" width="210" x="100" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A2&lt;br&gt;Подготовить&lt;br&gt;ингредиенты по плану" vertex="1">
+          <mxGeometry height="120" width="210" x="390" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A3&#xa;Приготовить пюре&#xa;и котлеты" vertex="1">
+          <mxGeometry height="120" width="210" x="680" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A4&#xa;Подать&#xa;семейный ужин" vertex="1">
+          <mxGeometry height="120" width="210" x="970" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A5&#xa;Оценить результат&#xa;ужина" vertex="1">
+          <mxGeometry height="120" width="210" x="1260" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Рецепт, бюджет, время приготовления, пожелания семьи" vertex="1">
+          <mxGeometry height="70" width="500" x="450" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tools" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Плита, кастрюли, сковорода, кухонные принадлежности" vertex="1">
+          <mxGeometry height="70" width="500" x="450" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" edge="1" parent="1" source="a1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a2" value="Список&lt;div&gt;продуктов&lt;/div&gt;&lt;div&gt;и план&lt;/div&gt;">
+          <mxGeometry relative="1" y="30" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2" edge="1" parent="1" source="a2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a3" value="Подготовлен.&lt;div&gt;ингредиенты&lt;/div&gt;">
+          <mxGeometry relative="1" y="30" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d3" edge="1" parent="1" source="a3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a4" value="Готовые&lt;div&gt;пюре и&lt;/div&gt;&lt;div&gt;котлеты&lt;/div&gt;">
+          <mxGeometry relative="1" y="30" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d4" edge="1" parent="1" source="a4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a5" value="Поданный&lt;div&gt;ужин&lt;/div&gt;">
+          <mxGeometry relative="1" y="30" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d6" edge="1" parent="1" source="rules" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a3" value="Управление">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="785" y="210" />
+              <mxPoint x="785" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d7" edge="1" parent="1" source="tools" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a3" value="Механизмы">
+          <mxGeometry relative="1" x="0.3913" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="785" y="660" />
+              <mxPoint x="785" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="feedback1" edge="1" parent="1" source="a5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=3;dashed=1;endArrow=block;endFill=1" target="a1" value="Отзывы и замечания">
+          <mxGeometry relative="1" x="-0.2606" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1365" y="600" />
+              <mxPoint x="205" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="A3" name="A3 Декомпозиция приготовления">
+    <mxGraphModel dx="1666" dy="1052" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1550" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title3" parent="1" style="text;html=1;fontSize=23;align=center;verticalAlign=middle" value="Декомпозиция блока A3: приготовление пюре и котлет" vertex="1">
+          <mxGeometry height="50" width="1050" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="a31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A31&#xa;Подготовить картофель" vertex="1">
+          <mxGeometry height="100" width="220" x="130" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="a32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A32&#xa;Сварить картофель" vertex="1">
+          <mxGeometry height="100" width="220" x="430" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="a33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A33&#xa;Приготовить пюре" vertex="1">
+          <mxGeometry height="100" width="220" x="730" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="a34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A34&lt;br&gt;Слепить котлеты" vertex="1">
+          <mxGeometry height="100" width="220" x="130" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="a35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A35&#xa;Обжарить и довести котлеты до готовности" vertex="1">
+          <mxGeometry height="100" width="220" x="430" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="a36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15" value="A36&#xa;Проверить качество блюд" vertex="1">
+          <mxGeometry height="120" width="250" x="1080" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="ingredients" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Картофель, фарш, лук, молоко, масло, специи, вода" vertex="1">
+          <mxGeometry height="130" width="90" x="10" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="qualityout" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Проверенные готовые блюда" vertex="1">
+          <mxGeometry height="100" width="150" x="1400" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="rules3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Рецепт, нормы времени и температуры, критерии готовности, предпочтения семьи" vertex="1">
+          <mxGeometry height="65" width="550" x="430" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tools3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14" value="Плита, кастрюля, сковорода, толкушка, нож, доска, миска" vertex="1">
+          <mxGeometry height="65" width="650" x="400" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="f31" edge="1" parent="1" source="a31" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a32" value="Очищенный&lt;div&gt;картофель&lt;/div&gt;">
+          <mxGeometry relative="1" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f32" edge="1" parent="1" source="a32" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a33" value="Варёный&lt;div&gt;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;картофель&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.25" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f33" edge="1" parent="1" source="a34" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a35" value="Слепленные&lt;div&gt;котлеты&lt;/div&gt;">
+          <mxGeometry relative="1" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f34" edge="1" parent="1" source="a33" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a36" value="Готовое пюре">
+          <mxGeometry relative="1" x="-0.2" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f35" edge="1" parent="1" source="a35" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a36" value="Готовые котлеты">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f36" edge="1" parent="1" source="a36" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="qualityout" value="Результат&lt;div&gt;контроля&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.1429" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f37" edge="1" parent="1" source="rules3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a33" value="Управление">
+          <mxGeometry relative="1" x="-0.0811" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="197.5" />
+              <mxPoint x="840" y="197.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f38" edge="1" parent="1" source="rules3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a35" value="Управление">
+          <mxGeometry relative="1" x="0.0857" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="720" y="360" />
+              <mxPoint x="540" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f39" edge="1" parent="1" source="tools3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a33" value="Механизм">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f40" edge="1" parent="1" source="tools3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1" target="a35" value="Механизм">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f41" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=3;dashed=1;endArrow=block;endFill=1" value="Растолкать пюре получше по необходимости">
+          <mxGeometry relative="1" x="0.284" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1340" y="420" />
+              <mxPoint x="1340" y="180" />
+              <mxPoint x="840" y="180" />
+            </Array>
+            <mxPoint x="1330" y="420" as="sourcePoint" />
+            <mxPoint x="840" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f42" edge="1" parent="1" source="a36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=3;dashed=1;endArrow=block;endFill=1" target="a35" value="Проверить готовность">
+          <mxGeometry relative="1" x="0.1927" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1340" y="410" />
+              <mxPoint x="1340" y="650" />
+              <mxPoint x="540" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0TpF9pwNO7ha9NoK01G5-1" edge="1" parent="1" source="ingredients" style="endArrow=classic;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.538;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="a31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="439.94" />
+              <mxPoint x="120" y="280" />
+            </Array>
+            <mxPoint x="110" y="480" as="sourcePoint" />
+            <mxPoint x="130" y="439.94" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0TpF9pwNO7ha9NoK01G5-2" edge="1" parent="1" source="ingredients" style="endArrow=classic;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1.009;exitY=0.538;exitDx=0;exitDy=0;exitPerimeter=0;curved=0;" target="a34" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0808" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="440" />
+              <mxPoint x="120" y="560" />
+            </Array>
+            <mxPoint x="110" y="470" as="sourcePoint" />
+            <mxPoint x="160" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
